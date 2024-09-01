@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Tab Usage Manager",
+    "version": "1.0",
+    "description": "Manage tab usage and prompt to close lesser used tabs.",
+    "permissions": [
+      "tabs",
+      "storage",
+      "notifications"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "action": {
+      "default_popup": "popup.html"
+    },
+    "icons": {
+      "128": "icons/icon128.png"
+    }
+  }
+  
